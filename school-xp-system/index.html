@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>School XP System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPage">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="dashboard" style="display:none;">
+  <h2>Dashboard</h2>
+  <p id="xpDisplay"></p>
+  <h3>Tasks</h3>
+  <div id="tasks"></div>
+  
+  <h3>Leaderboard</h3>
+  <div id="leaderboard"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
